@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <meta name="discription" content="Gujjula Viswa Teja's Portfolio, Aspiring Fronted Developer And Skilled In HTMl,CSS,JS  ">
+        <meta name="keywords" content="Gujjula Viswa Teja,Frontend Developer,CSS,HTML,Js,Portfolio">
+        <meta name="author" content="Gujjula Viswa Teja">
+
+        <title> Viswa Teja | Frontend Developer Portfolio </title>
+        <link rel="icon" type="image/png" href="logo.png">
+        
+        <style>
+              
+              table {
+                border-collapse:collapse;
+                width: 50%;
+                
+              }
+              table,th,td {
+
+                border:1px solid black;
+
+              }
+
+              th,td {
+                padding:10px;
+                text-align:center;
+               
+              }
+
+              th {
+
+                background-color:cornflowerblue;
+              }
+
+              td:hover {
+                  
+                color:palevioletred;
+
+              }
+
+            ul {
+                list-style-type : none;
+                margin:0;
+                padding:0;
+                overflow:hidden;
+                background-color:grey;
+            }
+
+            ul {
+                 
+                display:flex;
+            }
+
+            nav a {
+                
+                display : block;
+                color:white;
+                text-align:center;
+                padding:16px;
+                text-decoration:none;
+            }
+
+            nav a:hover {
+
+                background-color:blue;
+                
+            }
+
+            video {
+
+                max-width:100%;
+                height:auto
+
+            }
+
+            body  {
+                
+                font-family: Arial, sans-serif;
+                margin:auto;
+                max-width:1000px;
+                background-color:#f4f4f4;
+                
+            }
+
+            .extra-links a:link {
+                color:blue;
+            }
+
+            .extra-links a:visited {
+                 color:purple;
+            }
+            .extra-links a:hover {
+                background-color:darkblue;
+
+            }
+
+
+
+
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#home" >HOME</a></li>
+                    <li><a href="#about" >ABOUT</a></li>
+                    <li><a href="#skills">SKILLS</a></li>
+                    <li><a href="#projects">PROJECTS</a></li>
+                    <li><a href="#link-section">LINKS</a></li>
+                    <li><a href="#image-link">IMAGE</a></li>
+                    <li><a href="#media">MEDIA</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                    <li><a href="#login">LOGIN</a></li>
+                </ul>
+            </nav>
+
+        </header>
+        <hr>
+
+    <h1 id="home">Gujjula Viswa Teja</h1>
+    
+    <p>Aspiring Frontend Developer</p>
+    <hr>
+
+    <h2 id ="about">ABOUT ME</h2>
+
+    <p>I am Gujjula Viswa Teja,<br>
+
+    Currently pursuing B.tech Final Year In ECE,At Sir Cr Reddy College Of Engineering,Eluru.
+
+    <br>
+    Iam Currently Learning Frontend Development.</p>
+
+    <img src="profile.jpg" alt=" Profile Photo Of Gujjula Viswa Teja" width="150" height="200">
+    <hr>
+
+    <h2 id="skills">SKILLS</h2>
+
+    <table>
+        <tr>
+            <th>Skill Name</th>
+            <th>Level</th>
+            <th>Experience</th>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>Beginner</td>
+            <td>3 months</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>Beginner</td>
+            <td>2 months</td>
+        </tr>
+        <tr>
+            <td>JAVA SCRIPT</td>
+            <td>Learning Stage</td>
+            <td>1 week</td>
+        </tr>
+    </table>
+    <hr>
+    <h2 id="projects">PROJECTS</h2>
+
+    <p>I have done an <q>Indoor Air Quality Monitoring And Controlling System</q>as the part of my btech final year project as an ece guy.</p>
+    <p>About the project there is small clip add , you can see it in media section</p>
+    <hr>
+
+    <h2 id="link-section">LINKS</h2>
+
+    <p> In This Section Different Links Are Available To You </p>
+
+    <div class="extra-links">
+
+    <a href="https://www.w3schools.com/">w3_schools_link</a>
+    <br>
+    <a href="https://www.google.com/" target="_blank" rel="noopener noreferrer">Google_link</a>
+    <br>
+    <a href="mailto:karunakargujjula8@gmail.com?subject=HELLO DAD">send an E mail</a>
+    <br>
+    </div>
+    <hr>
+
+    <h2 id="image-link">IMAGE LINK SECTION</h2>
+    <a href="https://www.google.com/" target="_blank" rel="noopener noreferrer"> <img src="developer_image.jpg"   alt="frontend_developer_image" width="200"> </a>
+    <br>
+    <hr>
+
+    <h2 id="media">MEDIA SECTION</h2>
+    <section>
+
+        <h4>Project Photo...</h4>
+        <img src="hardware.jpeg" alt="Hardware photo" width="200"><br><br>
+
+        <h4>This is about project video...</h4>
+
+        <video controls>
+            <source src="project.mp4" type="video/mp4">
+        </video>
+
+    </section>
+    <hr>
+
+    <h2 id="contact">CONTACT INFO</h2>
+
+    <form action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input  type="email" id="email" name="email" placeholder="Enter your mail" required><br><br>
+
+        <label for="tel">ph-no:</label>
+        <input type="tel" id="tel" name="tel" placeholder="Enter your mobile numb" required><br><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" cols="20"></textarea><br><br>
+
+        <input type="submit" value="submit">
+    </form>
+    <hr>
+
+    <h2 id="login">LOGIN FORM</h2>
+
+    <form>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label>Gender :</label>
+
+        <label for="male"></label>
+        <input type="radio" id="male" name="gender" value="male">Male
+
+        <label for="female"></label>
+        <input type="radio" id="female" name="gender" value="female">Female<br><br>
+
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+
+    </form>
+
+    </body>
+</html>
